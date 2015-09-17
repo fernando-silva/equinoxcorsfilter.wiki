@@ -13,7 +13,7 @@
 
 ![Alt text](../wiki/images/installUpdateSite-3.png?raw=true)
 
-###7. The file must be in the provision_profiles dir of the Jazz Application and must have the following content:
+###7. The file must be in the _provision_profiles_ dir of the Jazz Application and must have the following content:
 
 url=file:dir_to_the_update_site (ex.: ccm/sites/equinox-cors-filter-update-site)  
 featureid=equinox.cors.filter.feature 
