@@ -1,0 +1,2 @@
+### 1. Open the _plugin.xml_ file located in **equinox-cors-filter** and modify or add **init-param** tags.
+### 2. The list of avaible configurations can be found in [CORS Filter Configuration](http://software.dzhuvinov.com/cors-filter-configuration.html)
