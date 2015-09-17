@@ -1,1 +1,3 @@
-Welcome to the equinoxcorsfilter wiki!
+Welcome to the Equinox CORS Filter wiki!
+
+
